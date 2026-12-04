@@ -13,7 +13,7 @@ fenêtres de rate-limit, % restant et compte à rebours avant reset.
 ![React](https://img.shields.io/badge/React-18-2b1f3d?style=for-the-badge&logo=react&logoColor=ffc24a)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-2b1f3d?style=for-the-badge&logo=typescript&logoColor=ffc24a)
 ![Vitest](https://img.shields.io/badge/tests-vitest-2b1f3d?style=for-the-badge&logo=vitest&logoColor=ffc24a)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2b1f3d?style=for-the-badge&logoColor=ffc24a)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-2b1f3d?style=for-the-badge&logoColor=ffc24a)](LICENSE)
 
 <img src="docs/screenshot.png" alt="Capture d'écran de Bails : cartes Claude Code, Codex et Antigravity avec jauges de quota pixelisées" width="420" />
 
@@ -195,7 +195,7 @@ L'historique des versions est dans [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 LICENSE
 
-[MIT](LICENSE) © 2026 ansicode.
+[GPL-3.0](LICENSE) © 2026 ansicode.
 
 Les polices Press Start 2P et VT323 sont distribuées sous
 [SIL Open Font License 1.1](https://openfontlicense.org/) ; Electron et React sous licence MIT.
